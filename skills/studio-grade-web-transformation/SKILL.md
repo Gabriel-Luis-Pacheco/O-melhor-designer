@@ -37,7 +37,7 @@ For every task involving UI, UX, product interaction, brand, typography, imagery
 5. Apply the **purpose** and **convergence** tests: each significant choice needs a product/user/brand reason; detect unjustified clusters, not isolated ingredients. Do not infer AI authorship from a font, color, gradient, em dash, icon library or framework.
 6. Re-audit real rendered desktop/mobile and important states. Repair unjustified P0/P1 and material P2 clusters. If browser or scanner evidence is unavailable, say NOT VERIFIED.
 
-Do not replace one slop aesthetic with another. Never ban a gradient, card, serif, mono font, dark theme, green accent, bento, pill, glass, animation, icon or grid solely because AI often uses it. Keep it only when intentional, coherent, useful, accessible and performant. Avoid generic sameness **and** sterile overcorrection.
+Do not replace one slop aesthetic with another. Do not ban an individual ingredient—gradient, card, serif, mono, dark theme, green accent, bento, pill, glass, motion, icon or grid—merely because AI often uses it. Keep it only when intentional, coherent, useful, accessible and performant. Avoid generic sameness **and** sterile overcorrection.
 
 For major redesigns, research emerging patterns using recent independent sources and repeated examples. Record dates, source quality, recurrence, confidence and false-positive risk. Mark weak signals SUSPECTED; do not invent a “third wave”. Refresh the radar at least every 90 days for ongoing work.
 
