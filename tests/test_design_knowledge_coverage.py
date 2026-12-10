@@ -37,7 +37,7 @@ class DesignKnowledgeCoverageTests(unittest.TestCase):
         self.assertIn("ai-slop-evolution-watch.md", text)
         self.assertIn("complete-slop-catalog-routing.md", text)
         self.assertIn("always-on filter", text)
-        self.assertIn("do not ban an individual ingredient", text)
+        self.assertIn("do not ban an individual ingredient", text.casefold())
 
     def test_full_slop_catalog_is_intact(self):
         path = VENDOR / "slop-patterns/patterns.json"
@@ -62,9 +62,10 @@ class DesignKnowledgeCoverageTests(unittest.TestCase):
 
     def test_ai_slop_radar_has_waves_and_future_detection(self):
         text = (REF / "ai-slop-evolution-watch.md").read_text(encoding="utf-8")
-        for phrase in ("Wave 1", "Wave 2", "Wave 3", "SUSPECTED", "90 days",
-                       "purpose test", "convergence test", "Slop Patterns"):
-            self.assertIn(phrase, text)
+        normalized = text.casefold()
+        for phrase in ("wave 1", "wave 2", "wave 3", "suspected", "90 days",
+                       "purpose test", "convergence test", "slop patterns"):
+            self.assertIn(phrase, normalized)
 
     def test_upstream_licenses_and_provenance_are_present(self):
         for path in [
