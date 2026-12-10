@@ -48,7 +48,7 @@ Em landing/hero principal com redesign, buscar ate cerca de 10 concorrentes/subs
 npx skills add Gabriel-Luis-Pacheco/Best-Designer-in-the-World.- --skill studio-grade-web-transformation
 ~~~
 
-O repositório FULL contém mais de 18 mil arquivos espelhados de terceiros. Para uma instalação mais leve, prefira o **ZIP CORE** gerado pelo CI ou localmente (veja [instruções](docs/CORE_PACKAGE.md)); ele **não inclui** especialistas e executáveis externos. Não confunda materiais disponíveis no repositório com ferramentas instaladas.
+O repositório FULL contém mais de 18 mil arquivos espelhados de terceiros. Para uma instalação mais leve, prefira o **ZIP CORE** gerado pelo CI ou localmente (veja [instruções](docs/CORE_PACKAGE.md)); ele inclui somente os dois snapshots MIT essenciais de anti-slop (`slop-patterns` e `anti-ai-slop-muris11`) e **não inclui** os demais especialistas, espelhos ou executáveis externos. Não confunda materiais disponíveis no repositório com ferramentas instaladas.
 
 **Prompt de uso:** "Analise o produto e as telas existentes. Preserve as funcionalidades e a identidade. Se for redesign, compare cada seção com referências reais, reescreva as partes fracas, implemente e teste a experiência completa em desktop/mobile. Verifique o CTA até o primeiro valor, apresente capturas e diga o que não foi testado. Não entregue só um plano nem invente métricas."
 
@@ -60,7 +60,7 @@ O histórico de importações, decisões e versões continua abaixo; não é nec
 
 A revisão de engenharia isolou os testes próprios do Playwright para evitar que os **12 espelhos externos** executem suítes não relacionadas. O workflow agora verifica a descoberta de testes antes de iniciar o browser. Consulte [o runbook de benchmark](docs/EXECUTION_AND_BENCHMARK_2026-11-19.md): **nenhuma melhora estética ou de conversão é anunciada como comprovada sem artefatos renderizados, comparação controlada e avaliação independente**.
 
-A cópia completa continua neste repositório. Para uso sem os grandes espelhos, a CI gera um [arquivo CORE](docs/CORE_PACKAGE.md) como artefato `design-os-prime-core`; localmente: `python scripts/build_core_package.py --output dist/design-os-prime-core.zip`. Esse ZIP contém a skill e seus recursos próprios, **não** as skills e CLIs terceirizadas. Não confundir o ZIP CORE com `npx skills add` no repositório inteiro, que pode continuar transferindo os espelhos.
+A cópia completa continua neste repositório. Para uso sem os grandes espelhos, a CI gera um [arquivo CORE](docs/CORE_PACKAGE.md) como artefato `design-os-prime-core`; localmente: `python scripts/build_core_package.py --output dist/design-os-prime-core.zip`. Esse ZIP contém a skill, seus recursos próprios e os dois snapshots MIT essenciais de anti-slop, mas **não** as demais skills, CLIs ou mirrors terceirizados. Não confundir o ZIP CORE com `npx skills add` no repositório inteiro, que pode continuar transferindo os espelhos.
 
 Diretrizes operacionais novas: [aceitação de qualidade visual](skills/studio-grade-web-transformation/references/visual-craft-acceptance.md) e [compreensão/primeiro valor](skills/studio-grade-web-transformation/references/human-comprehension-first-value.md). São protocolos de execução, não resultados de benchmark.
 

@@ -1,3 +1,8 @@
+### 2026-12-10 — CORE distribution retains essential anti-slop references
+- Updated the deterministic CORE archive to include only two selected MIT anti-slop datasets (575-pattern surface/behavioral catalogue + complementary P0–P6 reference) while excluding all other vendor mirrors, skill packs and upstream executables.
+- Updated package manifest scope and tests for selective inclusion, vendor exclusion, file hashes and deterministic output.
+- Updated the CORE guide and README so the recommended lightweight install does not silently lose anti-slop reference data required by the active skill.
+
 ### 2026-12-10 — Full 575-pattern visual + behavioral anti-slop corpus (v14 additive)
 - Vendored the complete MIT-licensed Slop Patterns v1.12.0 dataset: 575 stable-ID entries, 290 surface and 285 behavioral patterns, full taxonomy, source metadata, LICENSE, CITATION and provenance.
 - Added progressive routing for 16 groups, including agent agency/control, transparency, conversation, consent, money, safety, provenance, input/feedback and generated content.
