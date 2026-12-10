@@ -74,7 +74,7 @@ For presentations only, use `references/presentation-slide-craft.md`; render and
 - **Brand and art direction:** `references/brand-identity-and-art-direction-system.md`, `references/brand-affinity-and-desire.md`, `references/visual-direction-and-anti-slop-atelier.md`.
 - **UX / IA / methods:** `references/interaction-ux-research-and-information-architecture.md`, `references/design-methodologies-and-operating-model.md`, `references/advanced-product-ux-operations.md`.
 - **Motion / character:** `references/motion-animation-and-character-craft.md`, `references/motion-studio-pack-2026.md`.
-- **Conversion / copy:** `references/conversion-copywriting-and-ethical-behavioral-design.md`, `references/positioning-and-copywriting.md`, `references/full-funnel-commercial-orchestration.md`.
+- **Conversion / copy:** `references/conversion-copywriting-and-ethical-behavioral-design.md`, `references/positioning-and-copywriting.md`, `references/copy-lab-and-ethical-psychology.md`, `references/funnel-measurement-experiments-and-release.md`, `references/full-funnel-commercial-orchestration.md`.
 - **Learning:** `references/learning-experience-and-game-ux.md`, `references/competency-stage-production.md`.
 - **Systems / quality:** `references/design-systems-accessibility-performance-and-quality.md`, `references/visual-regression-harness.md`, `references/commercial-launch-evidence.md`.
 - **References / ready-made assets:** `references/reference-and-asset-sourcing-atlas.md`, `references/reference-led-visual-intelligence.md`, `references/ethics-and-licensing.md`.
