@@ -155,3 +155,41 @@ Run `--help` for input schemas where supported. Use templates only when they red
 ## Experiments in the full repository
 
 The installed package includes `references/eval-harness.md`, `evals/evals.json` and the human review rubric. Repository-only tooling includes the agent runner, scope diff verifier, comparison scripts and league claim gate. Never imply repository-only scripts exist in a standalone installation. Competitor source verification, actual repeated executions and blind reviews are separate steps; a catalog entry or a nonempty screenshot file is not a win.
+
+
+## Complete design knowledge canon — 2026-12-10
+
+These modules are now part of the installed skill. Start at `references/design-knowledge-master-index.md`; it routes modules by task and distinguishes standards, empirical findings, heuristics, frameworks and aesthetic hypotheses.
+
+| Resource | Subject |
+|---|---|
+| `references/design-knowledge-master-index.md` | Canonical map of all design disciplines, task routing, evidence classes and conflict resolution |
+| `references/design-laws-and-principles-atlas.md` | Gestalt, visual principles, Hick/Fitts/Jakob/Tesler, Nielsen heuristics, attention, memory, behavioral and learning effects |
+| `references/visual-design-composition-typography-color.md` | Composition, hierarchy, grid, spacing, typography anatomy, color theory, imagery, iconography and data visualization |
+| `references/brand-identity-and-art-direction-system.md` | Positioning, identity platform, distinctive assets, brand architecture, voice and art direction |
+| `references/interaction-ux-research-and-information-architecture.md` | Research methods, JTBD, IA, navigation, interaction contracts, forms, states, trust and usability testing |
+| `references/design-methodologies-and-operating-model.md` | Double Diamond, Design Thinking, Lean UX, service design, research operations and component-first work |
+| `references/motion-animation-and-character-craft.md` | Micro/macro motion, transitions, Disney principles, character rigging, body mechanics, visemes and motion QA |
+| `references/conversion-copywriting-and-ethical-behavioral-design.md` | AIDA/PAS/BAB/FAB, funnels, positioning, pricing, first value, ethical psychology and experiment integrity |
+| `references/learning-experience-and-game-ux.md` | CEFR, speaking/listening/reading/writing, multimedia learning, retrieval, spacing, feedback and ethical gamification |
+| `references/design-systems-accessibility-performance-and-quality.md` | Tokens, component architecture, accessibility, WCAG, responsive engineering, Core Web Vitals and QA |
+| `references/reference-and-asset-sourcing-atlas.md` | Sites that map complete product flows, inspiration galleries, ready-made components/assets, provenance and licensing |
+| `references/ai-design-quality-and-visual-evaluation.md` | AI design workflow, model convergence, critique, evidence quality and visual evaluation limits |
+| `references/ai-slop-evolution-watch.md` | Always-on taxonomy of old/new/emerging slop, severity, anti-overcorrection and a dated radar for future waves |
+| `vendor/anti-ai-slop-muris11/antislop.md` | Attributed upstream MIT reference catalog (~180 indicators / P0–P6); not an executable skill or an authority over Design OS |
+| `vendor/anti-ai-slop-muris11/PROVENANCE.md` and `LICENSE` | Upstream commit, date, attribution, license and update instructions |
+
+**Mandatory routing:** any visual/copy/motion/brand/UI task applies `ai-slop-evolution-watch.md`; major redesigns read the master index and all relevant module bodies. The filter is always-on, but the full reference library is loaded progressively to protect context and execution budget.
+
+
+## Complete surface + behavioral AI-slop data — 2026-12-10
+
+| Resource | Subject |
+|---|---|
+| `references/complete-slop-catalog-routing.md` | How to query the full 575-pattern MIT corpus, apply it to both visual surfaces and behavioral UX, understand evidence labels and agent-oversight stages |
+| `vendor/slop-patterns/patterns.json` | Full descriptive source corpus: 575 stable-ID entries with why, who is harmed, fix, heuristic, sightings, sources and metadata |
+| `vendor/slop-patterns/taxonomy.json` | Compact taxonomy and stable IDs/codes, categories, detection labels, versions and source references |
+| `vendor/slop-patterns/CITATION.cff` / `LICENSE` / `PROVENANCE.md` | Citation, MIT terms and exact upstream snapshot details |
+| `vendor/anti-ai-slop-muris11/antislop.md` | Complementary ~180-indicator P0–P6 taxonomy; preserve its separate MIT license and provenance |
+
+The 575 corpus covers 290 surface patterns and 285 behavioral patterns across 16 groups: Colour & type, Layout, Copy, Agency & control, Transparency, Imagery & icons, Conversation, Data & consent, Money, Accessibility, Components, Motion & performance, Safety, Provenance, Input & feedback, and Generated content. Use `references/ai-slop-evolution-watch.md` for dated waves and future-pattern discovery. Do not treat a single design ingredient as proof of AI authorship.

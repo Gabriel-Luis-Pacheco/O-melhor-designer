@@ -1,3 +1,19 @@
+### 2026-12-10 — Full 575-pattern visual + behavioral anti-slop corpus (v14 additive)
+- Vendored the complete MIT-licensed Slop Patterns v1.12.0 dataset: 575 stable-ID entries, 290 surface and 285 behavioral patterns, full taxonomy, source metadata, LICENSE, CITATION and provenance.
+- Added progressive routing for 16 groups, including agent agency/control, transparency, conversation, consent, money, safety, provenance, input/feedback and generated content.
+- Added source evidence boundaries and recorded the one-entry mismatch between the upstream taxonomy metadata's auto-checkable count and individual detection labels.
+- Clarified that the separate hosted Slop Score scanner is proprietary, and that the vendored data does not install/connect/run the MCP.
+- Expanded anti-slop guidance beyond visual clichés; added Design Lounge's small self-reported 104-site sample as a caution against using em dashes, gradients or purple as AI-authorship verdicts.
+- No claim of zero slop, complete future coverage, independent benchmark win or visual superiority; dynamic radar remains dated and source-graded.
+
+### 2026-12-10 — Complete design knowledge canon + evolving AI-slop radar (v14 additive)
+- Added a master index and modular guides for design laws/perception, visual design/typography/color, branding/art direction, interaction/UX/IA, design methodologies, motion/character animation, conversion/copy/behavior, learning experience, design systems/accessibility/performance, reference/asset sourcing and AI design evaluation.
+- Made the anti-slop evolution watch mandatory for visual, product, copy and motion work; it covers classic purple-gradient SaaS, cream/terracotta editorial defaults, post-filter successor patterns, copy/motion/authenticity/UX/code slop and a source-graded radar for future waves.
+- Added a full attributed MIT snapshot of muris11/anti-ai-slop with LICENSE and provenance. It is a research reference, not an automatically installed/executed skill; Design OS's own routing remains authoritative.
+- Explicitly distinguishes standards, empirical findings, heuristics, frameworks, conventions and taste; avoids presenting every named effect as a scientific law.
+- Keeps progressive disclosure: always-on slop filter, task-routed knowledge modules, no full-canon preload for small PATCH tasks.
+- This is an additive knowledge integration, not proof of better visual output. No new independent design benchmark, human user study, A/B result or conversion lift is claimed.
+
 ### 2026-11-11 — Visual-first creative implementation (v14 additive)
 - Put visual production and inspected pixels ahead of lengthy plans and redundant growth/QA prose (approximately 4.5 KB cut from the SKILL.md core).
 - Added a code-first visual direction and asset guide: distinct working sketches, hero/proof/ending, mobile recomposition and causal repair.

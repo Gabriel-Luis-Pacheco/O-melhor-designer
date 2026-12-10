@@ -27,6 +27,21 @@ Deliver the actual requested result **in source and rendered pixels**, not a lon
 
 **Revenue-Centric Design** in `vendor/revenue-centric-design/` is independently licensed with attribution and restrictions on betting/casino/gambling; the root MIT does not override it. Load only relevant principles.
 
+## Always-on design knowledge and AI-slop filter
+
+**For every task that creates, edits, reviews or specifies visual UI, UX, branding, typography, imagery, copy, motion or product interaction:**
+1. Read `references/design-knowledge-master-index.md` as the map of the complete design knowledge system.
+2. Apply `references/ai-slop-evolution-watch.md` as an **always-on filter** before choosing a visual direction and again after rendering. For substantial redesigns and full audits, also consult `references/complete-slop-catalog-routing.md` and query the vendored 575-pattern catalogue in `vendor/slop-patterns/` across both surface and behavioral tracks. The local watch covers old, new, successor and future patterns; the full catalogue adds agent oversight, transparency, conversation, data/consent, money, safety, provenance, input/feedback and generated-content failures.
+3. Load the relevant specialist modules named by the master index. For significant REDESIGN/REBUILD, read the modules for every material discipline in scope; do not cite the index as a substitute for consulting its relevant content.
+4. Run the **purpose test** and **convergence test** on significant visual decisions. Reject unchosen template defaults and unjustified clusters; do not infer AI authorship from one visual cue.
+5. After implementation, inspect actual rendered pixels and run the anti-slop review again. Repair unjustified P0/P1 defects and material P2 clusters before claiming completion. If the scan or browser is unavailable, state NOT_VERIFIED rather than pretending it passed.
+
+**Do not replace one slop aesthetic with another.** The "AI slop" taxonomy is a diagnostic filter, not a prescribed art direction. Do not ban an individual ingredient (gradient, card, serif, mono, dark theme, green accent, bento, pill, glass, animation, icon or grid) merely because models often use it. Keep it only when it has a specific product/user/brand purpose, is coherent with the full design system, and works in the rendered experience. Avoid both generic sameness and lifeless overcorrection.
+
+**Dynamic radar for emerging patterns:** for a major redesign or explicit anti-slop request, check current examples and sources before final direction; prefer recent independent evidence and repeated observations. Record date, source quality, examples, recurrence, confidence and false-positive risk. A proposed "new wave" is SUSPECTED until triangulated; never invent a third/fourth wave to sound current. Refresh the radar at least every 90 days when the project continues, and whenever a major new pattern is noticed. Preserve the history rather than silently rewriting the taxonomy.
+
+**Upstream anti-slop references:** `vendor/anti-ai-slop-muris11/` contains an attributed MIT-licensed snapshot of its P0–P6 indicator catalogue. `vendor/slop-patterns/` contains the MIT-licensed v1.12.0 data snapshot (575 stable-ID patterns: 290 surface and 285 behavioral), with LICENSE, citation and provenance. Both are reference datasets, not auto-installed tools. The separate Slop Patterns hosted scanner is proprietary and is not included; no MCP is connected or executed automatically. Do not run upstream installers. Design OS's active routing, scope, product truth, permissions and progressive-disclosure rules remain authoritative.
+
 ## Mandatory FULL-PAGE, FULL-FUNNEL competitor reconstruction
 
 **STOP-SHIP on new/major LPs, onboarding and system REDESIGN/REBUILD:** FIRST read `references/mandatory-competitor-reconstruction.md`. No code or copy from AI-invented “premium SaaS” templates before benchmarking. For flagship LPs inspect **6–10 live direct competitors** plus 2–4 great adjacent examples when available; for major system flows inspect 3–5 comparable apps. Choose 1–2 primary benchmarks. **Scroll each primary page from navigation to footer** on desktop/mobile. Inventory **every section and meaningful headline, subhead, hook, caption, CTA, form, objection and proof**: writing strategy, placement, order, photo, video, authentic product screen, motion trigger/state, proportions, typography, density and responsive behavior. URLs or hero-only screenshots do NOT count.
@@ -64,15 +79,21 @@ Consult `references/complete-skill-packs-routing.md` selectively; copied vendor 
 ## Guides — progressive disclosure
 
 `references/resource-index.md` is a lookup, not a preload. Select the smallest relevant subset:
-- Mandatory benchmark and weak LP: `references/mandatory-competitor-reconstruction.md`, `references/landing-reference-to-pixels.md`, `references/art-direction-and-hero-taste.md`, `references/human-editorial-and-anti-slop-gates.md`.
-- Full rebuild: `references/section-parity-and-competitive-rebuild.md`. Copy/proof: `references/landing-strategy-and-decision-architecture.md`, `references/evidence-to-scene-protocol.md`.
-- Visual benchmarking: `references/reference-led-visual-intelligence.md`, `references/code-first-visual-direction-studio.md`.
-- Components/validation: `references/component-first-design-orchestration.md`, `references/benchmark-pattern-transfer-and-validation.md`, `references/visual-craft-acceptance.md`.
-- Slides: `references/presentation-slide-craft.md`. SEO/GEO: `references/organic-discovery-operating-system.md`, `references/ai-answer-and-entity-visibility.md`. Motion: `references/motion-studio-pack-2026.md`.
-- Independent critique: `references/independent-critique-and-evidence-learning.md`. Vendor packs: `references/complete-skill-packs-routing.md`.
-
-
-Further guides on demand: `references/copy-lab-and-ethical-psychology.md`, `references/visual-direction-and-anti-slop-atelier.md`, `references/funnel-measurement-experiments-and-release.md`, `references/search-content-and-authority-engine.md`, `references/search-intelligence-measurement-loop.md`.
+- **Complete design knowledge map:** `references/design-knowledge-master-index.md`; named laws, effects, principles and evidence classes: `references/design-laws-and-principles-atlas.md`.
+- **Always-on AI-slop filter:** `references/ai-slop-evolution-watch.md`; complete 575-pattern visual + behavioral catalogue: `references/complete-slop-catalog-routing.md` and `vendor/slop-patterns/{patterns.json,taxonomy.json}`; AI design workflow/evaluation: `references/ai-design-quality-and-visual-evaluation.md`; editorial/copy slop: `references/human-editorial-and-anti-slop-gates.md`; complementary P0–P6 taxonomy: `vendor/anti-ai-slop-muris11/antislop.md`.
+- **Visual design:** `references/visual-design-composition-typography-color.md`, `references/typography-layout-craft.md`, `references/art-direction-and-optical-craft.md`, `references/reading-and-information-design.md`.
+- **Brand/art direction:** `references/brand-identity-and-art-direction-system.md`, `references/brand-canon.md`, `references/brand-affinity-and-desire.md`, `references/visual-direction-and-anti-slop-atelier.md`.
+- **UX and IA:** `references/interaction-ux-research-and-information-architecture.md`, `references/advanced-product-ux-operations.md`, `references/system-user-journeys-and-transactions.md`.
+- **Methods and specialist operations:** `references/design-methodologies-and-operating-model.md`, `references/component-first-design-orchestration.md`, `references/competency-stage-production.md`.
+- **Motion and character:** `references/motion-animation-and-character-craft.md`, `references/motion-studio-pack-2026.md`, `references/motion-3d-engineering-cookbook.md`.
+- **Conversion, sales and copy:** `references/conversion-copywriting-and-ethical-behavioral-design.md`, `references/positioning-and-copywriting.md`, `references/copy-lab-and-ethical-psychology.md`, `references/full-funnel-commercial-orchestration.md`, `references/funnel-measurement-experiments-and-release.md`.
+- **Education / learning:** `references/learning-experience-and-game-ux.md`, `references/competency-stage-production.md`, `references/activation-retention-and-ethical-engagement.md`.
+- **Design systems, accessibility, performance:** `references/design-systems-accessibility-performance-and-quality.md`, `references/visual-regression-harness.md`, `references/commercial-launch-evidence.md`, `references/native-interface-discipline.md`.
+- **Reference research and ready-made resources:** `references/reference-and-asset-sourcing-atlas.md`, `references/reference-led-visual-intelligence.md`, `references/design-system-extraction.md`, `references/ethics-and-licensing.md`.
+- **Full rebuild:** `references/mandatory-competitor-reconstruction.md`, `references/section-parity-and-competitive-rebuild.md`. Copy/proof: `references/landing-strategy-and-decision-architecture.md`, `references/evidence-to-scene-protocol.md`.
+- **Visual benchmarking and acceptance:** `references/code-first-visual-direction-studio.md`, `references/visual-craft-acceptance.md`, `references/independent-critique-and-evidence-learning.md`.
+- **SEO/GEO:** `references/organic-discovery-operating-system.md`, `references/ai-answer-and-entity-visibility.md`.
+- **Slides:** `references/presentation-slide-craft.md`.
 
 For vague briefs see `references/prompt-rescue-and-autonomous-direction.md`. Do not auto-load archived v14 instructions.
 
@@ -80,7 +101,7 @@ For vague briefs see `references/prompt-rescue-and-autonomous-direction.md`. Do 
 
 ## Verify and finish
 
-Inspect the rendered artifact; repair the worst defect and rerender states. Verify CTA→first value, keyboard/focus, mobile reflow, errors, reduced motion and regressions. Distinguish technical pass from artistic acceptance. Preserve excellent scenes.
+Inspect the rendered artifact; repair the worst defect and rerender states. Verify CTA→first value, keyboard/focus, mobile reflow, errors, reduced motion and regressions. Run the current anti-slop scan on rendered desktop/mobile and critical states; do not treat a detector as a beauty judge or an AI-authorship detector. Distinguish technical pass from artistic acceptance. Preserve excellent scenes.
 
 Genuine independent critique can help a major redesign if tools/budget permit. Otherwise call it self-review. Measured outcomes require actual data. Skill eval scenarios marked NOT_RUN are plans, not wins.
 

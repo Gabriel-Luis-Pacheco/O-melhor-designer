@@ -67,3 +67,33 @@ Nenhuma dessas fontes, isolada ou combinada, garante Awwwards. A qualidade final
 
 ## 17/10/2026 — Research-to-skill audit v11.2
 Full item-by-item conversation comparison: [CHAT_TO_SKILL_AUDIT_2026-10-17.md](CHAT_TO_SKILL_AUDIT_2026-10-17.md). Verified first-party source for GSAP: https://gsap.com/docs/v3/ ; creative studio author reports: https://tympanus.net/codrops/ ; web performance thresholds: https://web.dev/articles/vitals ; Impeccable source: https://github.com/pbakaus/impeccable ; UI/UX Pro Max source: https://github.com/nextlevelbuilder/ui-ux-pro-max-skill ; Marketing Skills: https://github.com/coreyhaines31/marketingskills . Entries are research references, not dependency installs or verified A/B results.
+
+
+## 10/12/2026 — AI-generated design homogenization and anti-slop evolution
+
+| Source | Type / date | What it supports | Limit / application |
+|---|---|---|---|
+| Anthropic Frontend Design skill | Official skill, retrieved 10/12/2026 | Explicitly identifies recurring generated defaults: cream + serif + terracotta, black + acid accent, broadsheet layout, uniform SaaS-card kit and template chrome. | Follow the brief; use as a diagnostic, not a blanket ban on those styles. Apache-2.0 source; the local Design OS filter is independently authored. |
+| Microsoft Research — *Interrogating Design Homogenization in Web Vibe Coding* | Research paper, Mar 2026 | AI-assisted web design can converge; productive friction and deliberate creator judgment can counter homogenization. | Research context and methods matter; not a universal aesthetic detector. |
+| Kyle Chayka, The New Yorker — *The A.I.-Design Aesthetic That's Taking Over the Internet* | Professional reporting/interviews, 24 Jun 2026 | Documents the cream/terracotta/serif/italic/ticker/rounded-dashboard visual cluster and the tendency for banned defaults to reappear in a different palette. | Reporting/interviews, not a controlled benchmark. |
+| STACKS — anti-slop UI synthesis | Practitioner source-graded synthesis, Nov 2026 | Describes successor waves and the risk that anti-slop tips become another house style. | Most cited sources are practitioner sources; treat as synthesis, not peer-reviewed research. |
+| Capital & Compute — *How to Fix AI Slop in Web Design* | Practitioner/tool analysis, 25 Sep 2026 | Identifies repeated generic clusters and advises diagnosing the whole cluster rather than banning individual ingredients. | Practitioner methodology; no universal conversion claim. |
+| AntiWebSlop | Tool author's guide, 5 Nov 2026 | Adds safe-green, mono/serif/eyebrow chrome and repeated interaction tells. | The author's own detector/samples are not representative global measurement. |
+| slop-detect | Tool-authored taxonomy, 2026 | Catalogs 82 visual/copy/craft indicators across multiple dimensions. | Detector inventory is not proof of AI authorship, design quality or benchmark validity. |
+| SoloDesign | Practitioner/tool-author analysis, 2026 | Reports safe-green, dark-glow and code-font / serif successor defaults. | Treat as emerging observations, triangulate before declaring a wave. |
+| DesignArena | Platform's own sample analysis, 2026 | Reports shifts in its generated-site preference sample and the danger of replacing one aesthetic default with another. | Platform-generated/voted sample is not representative of all websites or users. |
+| muris11/anti-ai-slop | Open-source taxonomy, MIT, snapshot at commit `5768372bf3272c7d59c354cec3a16f5c39d036bc` | Provides a broad P0–P6 indicator taxonomy and purpose/convergence logic. | Vendored reference only; attribution and MIT license preserved. |
+| OpenAI — *Designing delightful frontends with GPT-5.4* | Official product/engineering article, 20 Mar 2026 | Practical guidance on producing more deliberate frontends with AI-assisted workflows. | Guidance, not independent evidence of product superiority. |
+
+**Third-wave status (10/12/2026):** no sufficiently corroborated universal third-wave visual aesthetic identified. Record successor regressions as candidates with confidence and sample instead of inventing a single label. The active protocol is `skills/studio-grade-web-transformation/references/ai-slop-evolution-watch.md`; refresh before flagship redesigns and at least every 90 days for ongoing projects.
+
+
+## 10/12/2026 — Full behavioral slop and evidence limits
+
+| Source | Type / scope | What it adds | Limits |
+|---|---|---|---|
+| Pavithra Lamahewa / Precious Studio, Slop Patterns v1.12.0 | MIT data library, upstream commit `444934f9b3de67c52bb7f7a1fe21ac0b50271da8`, released 08/12/2026 | 575 stable-ID patterns: 290 surface and 285 behavioral, 16 groups; 83 agent-oversight patterns across scope, approve, act, watch/stop, receipt, undo/escalate. | Upstream taxonomy metadata says 101 auto-checkable while pattern detector labels sum to 102; 473 entries need human judgment. Hosted Slop Score scanner is proprietary, not vendored. |
+| Design Lounge / Susan Acharya — anti-slop site review | Publisher's own sample, 104 sites reviewed 30/11/2026 (44 AI-built, 60 handmade) | Reports untouched builder marks, empty-until-JS, default Lucide and default shadcn as differentiators in its sample; em dashes, gradients and indigo were not reliable AI-authorship signals in the same sample. | Small non-representative vendor/publisher sample; do not universalize percentages or call a cue proof of AI authorship. |
+| Slop Patterns — research page | Maintainer-published research notes | 4,725 Show HN launch pages (2016–2026) and 1,248 top Product Hunt launches. | These are defined samples, not a census of all products or user preferences. |
+
+Full snapshot and provenance: `skills/studio-grade-web-transformation/vendor/slop-patterns/`; operating guide: `skills/studio-grade-web-transformation/references/complete-slop-catalog-routing.md`.
