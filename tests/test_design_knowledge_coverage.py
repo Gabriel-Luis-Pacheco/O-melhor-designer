@@ -47,7 +47,8 @@ class DesignKnowledgeCoverageTests(unittest.TestCase):
         tracks = Counter(row["track"] for row in rows)
         self.assertEqual(tracks["surface"], 290)
         self.assertEqual(tracks["behavioral"], 285)
-        self.assertTrue(all(row.get("theFix") and row.get("sources") for row in rows))
+        self.assertTrue(all(row.get("theFix") and isinstance(row.get("sources"), list) for row in rows))
+        self.assertEqual(sum(not row["sources"] for row in rows), 11)
 
     def test_taxonomy_categories_and_counts(self):
         taxonomy = json.loads((VENDOR / "slop-patterns/taxonomy.json").read_text(encoding="utf-8"))

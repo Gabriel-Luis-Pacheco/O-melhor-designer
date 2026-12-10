@@ -55,7 +55,7 @@ These are examples, not the entire catalogue. Use the permanent codes and detail
 
 ## 3. Evidence quality and automated checking
 
-The upstream project reports **1,253 source links** and labels entries as published-source-backed, practitioner-observed or needing more evidence. Treat each entry's own evidence field individually; do not give all 575 equal scientific weight.
+The upstream project reports **1,253 source links** and labels entries as published-source-backed, practitioner-observed or needing more evidence. Treat each entry's own evidence field individually; do not give all 575 equal scientific weight. In this pinned snapshot, 11 entries have an empty `sources` array while being marked practitioner-observed; treat those as uncorroborated practitioner reports until independently checked.
 
 The upstream metadata reports 101 automatically checkable patterns. Pattern-level detection labels currently count 52 `automated` + 50 `automated, graded` + 473 `needs a person` (102 detector-assisted labels). Its README describes 102 checkable patterns and 104 rules. This one-record inconsistency is recorded in `PROVENANCE.md` rather than silently normalized. Treat automated checks as warnings/candidates only. **473 entries require human judgment** according to the taxonomy's detection labels.
 
